@@ -1,0 +1,12 @@
+{
+  "name": "tagih",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm --prefix packages/sdk test",
+    "e2e:testnet": "node --experimental-strip-types scripts/e2e-testnet.ts"
+  },
+  "devDependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

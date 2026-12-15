@@ -1,0 +1,10 @@
+{
+  "name": "@tagih/sdk",
+  "version": "0.1.0",
+  "description": "USDC invoices on Stellar for shops: SEP-7 pay links, memo matching, watch-only.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "Apache-2.0",
+  "scripts": { "test": "node --experimental-strip-types --test test/*.test.ts" },
+  "engines": { "node": ">=22.6" }
+}

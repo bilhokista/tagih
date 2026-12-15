@@ -1,0 +1,5 @@
+node_modules/
+.env
+CHECKLIST-SUBMIT.md
+docs/PESAN-KENNY.md
+docs/*.docx
